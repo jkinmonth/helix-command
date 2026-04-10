@@ -49,13 +49,32 @@ export const MISSIONS: Mission[] = [
   { id: "M-008", name: "Deep Space Relay Deployment", status: "in-progress", vehicles: 1, progress: 61, priority: "low" },
 ];
 
-export const TELEMETRY_HISTORY = Array.from({ length: 24 }, (_, i) => ({
-  time: `${String(i).padStart(2, "0")}:00`,
-  activeVehicles: Math.floor(Math.random() * 4) + 6,
-  avgVelocity: Math.floor(Math.random() * 15000) + 20000,
-  fuelConsumption: Math.floor(Math.random() * 400) + 800,
-  passengers: Math.floor(Math.random() * 80) + 120,
-}));
+export const TELEMETRY_HISTORY = [
+  { time: "00:00", activeVehicles: 7, avgVelocity: 24200, fuelConsumption: 920, passengers: 142 },
+  { time: "01:00", activeVehicles: 6, avgVelocity: 22800, fuelConsumption: 870, passengers: 128 },
+  { time: "02:00", activeVehicles: 6, avgVelocity: 21500, fuelConsumption: 840, passengers: 121 },
+  { time: "03:00", activeVehicles: 7, avgVelocity: 23100, fuelConsumption: 890, passengers: 135 },
+  { time: "04:00", activeVehicles: 8, avgVelocity: 25400, fuelConsumption: 960, passengers: 158 },
+  { time: "05:00", activeVehicles: 8, avgVelocity: 26800, fuelConsumption: 1010, passengers: 164 },
+  { time: "06:00", activeVehicles: 9, avgVelocity: 28200, fuelConsumption: 1080, passengers: 178 },
+  { time: "07:00", activeVehicles: 10, avgVelocity: 31400, fuelConsumption: 1150, passengers: 192 },
+  { time: "08:00", activeVehicles: 9, avgVelocity: 29800, fuelConsumption: 1100, passengers: 186 },
+  { time: "09:00", activeVehicles: 10, avgVelocity: 32100, fuelConsumption: 1180, passengers: 198 },
+  { time: "10:00", activeVehicles: 9, avgVelocity: 30500, fuelConsumption: 1120, passengers: 190 },
+  { time: "11:00", activeVehicles: 8, avgVelocity: 28900, fuelConsumption: 1060, passengers: 175 },
+  { time: "12:00", activeVehicles: 8, avgVelocity: 27200, fuelConsumption: 1000, passengers: 168 },
+  { time: "13:00", activeVehicles: 9, avgVelocity: 29600, fuelConsumption: 1090, passengers: 182 },
+  { time: "14:00", activeVehicles: 10, avgVelocity: 33200, fuelConsumption: 1200, passengers: 204 },
+  { time: "15:00", activeVehicles: 9, avgVelocity: 31800, fuelConsumption: 1160, passengers: 195 },
+  { time: "16:00", activeVehicles: 8, avgVelocity: 28400, fuelConsumption: 1040, passengers: 172 },
+  { time: "17:00", activeVehicles: 8, avgVelocity: 26900, fuelConsumption: 980, passengers: 160 },
+  { time: "18:00", activeVehicles: 7, avgVelocity: 25100, fuelConsumption: 940, passengers: 148 },
+  { time: "19:00", activeVehicles: 7, avgVelocity: 24600, fuelConsumption: 910, passengers: 140 },
+  { time: "20:00", activeVehicles: 8, avgVelocity: 26200, fuelConsumption: 970, passengers: 155 },
+  { time: "21:00", activeVehicles: 7, avgVelocity: 24800, fuelConsumption: 930, passengers: 145 },
+  { time: "22:00", activeVehicles: 7, avgVelocity: 23500, fuelConsumption: 880, passengers: 132 },
+  { time: "23:00", activeVehicles: 6, avgVelocity: 22100, fuelConsumption: 850, passengers: 125 },
+];
 
 export const ALERTS = [
   { id: 1, type: "warning" as const, message: "HX-003 fuel below 25% — holding orbit for emergency dock", time: "2 min ago" },
